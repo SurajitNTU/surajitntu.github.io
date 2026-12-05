@@ -57,3 +57,15 @@ After this branch is merged into `main` and Pages deploys it, open **https://sur
 The CMS edits one structured JSON file with separate expandable sections for biography, links, projects, publications, news, teaching, and recognition. It is not yet a full simulation-code editor. Creating a new MATLAB/Python engine or changing website layouts still requires code changes.
 
 **Current limits:** The CMS is a public webpage, but GitHub repository write access is required for saving content. The interface uses Sveltia's official CDN script and no password is embedded in the repository. The login flow has not yet been tested end-to-end with the owner's GitHub token; verify it once deployed.
+
+## December 2026 editorial redesign
+
+The site now uses a light, traditional academic theme and more concise, fact-based research descriptions. The IEEE membership certificate (`assets/ieee-membership.png`) was added after the owner supplied it in Google Drive.
+
+### Publication statistics
+
+The website computes the number of works listed on the site, journal articles, conference papers, and latest listed publication year from `data/site.json`. **These are website-list counts, not Google Scholar totals.**
+
+The CMS now has optional `scholarMetrics` fields: `citations`, `hIndex`, `i10Index`, and `asOf`. Enter these only after reading the numbers from the owner's Google Scholar profile, including the date of verification. The site shows *Not verified* until these are populated. Google Scholar totals are not reliably accessible in the current automated environment and are not synchronized automatically. A public Scholar link is always provided.
+
+When editing publications, keep author names and DOI metadata consistent with publishers/NTU records. The one-paragraph text is explicitly a **research summary**, not a verbatim official abstract. To change the theme or model engine, edit `index.html` and validate before deployment.
