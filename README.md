@@ -32,3 +32,15 @@ Academic profile and publication entries were prepared using user-supplied acade
 ## Privacy
 
 Do not commit unpublished research, credentials, unpublished experimental data or personal contact details that you do not intend to make public.
+
+## Publications and latest research
+
+Add `authors` (list), `abstract` (short editorial summary), `year`, `doi` and `venue` to a publication in `data/site.json`. Publications are ordered newest-first automatically. The first publication is showcased in the homepage's Latest Research feature. The short descriptions are editorial summaries, **not verbatim publisher abstracts**; consult the DOI for the official source. Update `news` to highlight new milestones.
+
+## Scholarships, certificates and teaching
+
+The `recognition` collection contains NTU Elite PhD Student Scholarships for academic years 113 and 114, Optica 2026 membership, and IEEE graduate student membership valid through December 2027. The certificates permitted for the portfolio are stored under `assets/`. The IEEE certificate is not hosted publicly, only the membership is described.
+
+Teaching assistant courses are stored in `teaching`, with links to the official NTU course pages. New courses can be added using the same JSON pattern.
+
+**Important:** The website does not automatically sync with Google Scholar or Google Drive; content is manually updated in `data/site.json`. A CMS and automated import workflow could be added later.
