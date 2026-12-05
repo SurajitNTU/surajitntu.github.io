@@ -50,6 +50,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$BRANCH"
+          # Keep the remote-tracking ref current before force-with-lease updates.
+          git fetch origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH" || true
           git add data/site.json publication-discovery.md
           git commit -m "Propose new publications for review"
           git push --force-with-lease origin "HEAD:refs/heads/$BRANCH"
