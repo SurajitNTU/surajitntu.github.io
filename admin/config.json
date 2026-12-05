@@ -264,6 +264,46 @@
                   "required": false
                 }
               ]
+            },
+            {
+              "name": "scholarMetrics",
+              "label": "Google Scholar Metrics (enter verified figures only)",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "citations",
+                  "label": "Total Citations",
+                  "widget": "number",
+                  "value_type": "int",
+                  "required": false
+                },
+                {
+                  "name": "hIndex",
+                  "label": "h-index",
+                  "widget": "number",
+                  "value_type": "int",
+                  "required": false
+                },
+                {
+                  "name": "i10Index",
+                  "label": "i10-index",
+                  "widget": "number",
+                  "value_type": "int",
+                  "required": false
+                },
+                {
+                  "name": "asOf",
+                  "label": "Verified date (YYYY-MM-DD)",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "source",
+                  "label": "Scholar profile URL",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
             }
           ]
         }
