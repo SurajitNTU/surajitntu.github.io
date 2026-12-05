@@ -54,27 +54,103 @@
     {
       "year": 2026,
       "title": "Metrology challenges and trends for through-glass vias in advanced semiconductor packaging",
+      "authors": [
+        "Surajit Das",
+        "Tan-Phuc Le",
+        "Sheng-Lih Yeh",
+        "Liang-Chia Chen"
+      ],
       "venue": "Measurement Science and Technology",
-      "doi": "10.1088/1361-6501/aebdbb"
+      "doi": "10.1088/1361-6501/aebdbb",
+      "abstract": "A review of the role of through-glass vias in heterogeneous packaging and the metrology challenges created by their high-aspect-ratio geometry. It examines manufacturing-relevant attributes such as via dimensions, sidewall quality and hidden defects, and surveys approaches toward reliable non-destructive characterization.",
+      "highlight": true
     },
     {
       "year": 2024,
       "title": "A Theoretical Study on the Global Analysis of New Multimodal Optical Metrology for Critical Dimension (CD) Measurement and Stress Analysis in Advanced Semiconductor Packaging",
+      "authors": [
+        "Surajit Das",
+        "Wei-Hsin Chein",
+        "Yen-Hung Hung",
+        "Fu-Sheng Yang",
+        "Liang-Chia Chen"
+      ],
       "venue": "IMPACT 2024",
-      "doi": "10.1109/IMPACT63555.2024.10818918"
+      "doi": "10.1109/IMPACT63555.2024.10818918",
+      "abstract": "The work theoretically evaluates multimodal optical metrology for critical-dimension measurement and thermomechanical stress assessment of high-aspect-ratio through-silicon vias. Finite-difference time-domain and finite-element simulations provide a framework for studying complementary measurement signals."
     },
     {
       "year": 2024,
       "title": "Advancements in metrology for advanced semiconductor packaging",
+      "authors": [
+        "Wei-Hsin Chein",
+        "Gaurav Pandey",
+        "Surajit Das",
+        "Liang-Chia Chen"
+      ],
       "venue": "Proceedings of SPIE",
-      "doi": "10.1117/12.3024745"
+      "doi": "10.1117/12.3024745",
+      "abstract": "An overview of non-contact and high-precision measurement techniques relevant to advanced semiconductor packaging. It compares microscopy, electron and scanning-probe approaches, scatterometry, reflectometry and interferometric methods while discussing constraints on high-throughput inline inspection."
     }
   ],
   "recognition": [
     {
-      "title": "IEEE Graduate Student Member",
-      "description": "Membership certificate valid through December 2027"
+      "title": "NTU Elite PhD Student Scholarship",
+      "period": "Academic year 114 · Semester 1 (2025–26)",
+      "description": "National Taiwan University, Graduate School of Advanced Technology. Elite PhD Student Scholarship.",
+      "image": "assets/scholarship-2025.jpg",
+      "type": "Scholarship"
+    },
+    {
+      "title": "NTU Elite PhD Student Scholarship",
+      "period": "Academic year 113 · Semester 1 (2024–25)",
+      "description": "National Taiwan University, Graduate School of Advanced Technology. Elite PhD Student Scholarship.",
+      "image": "assets/scholarship-2024.jpg",
+      "type": "Scholarship"
+    },
+    {
+      "title": "Optica Membership",
+      "period": "2026",
+      "description": "Certificate of Membership issued to Surajit Das by Optica for 2026.",
+      "image": "assets/optica-2026.jpg",
+      "type": "Professional membership"
+    },
+    {
+      "title": "IEEE Graduate Student Membership",
+      "period": "Valid through December 2027",
+      "description": "Graduate Student Member in good standing. Certificate on file; full certificate is not displayed publicly.",
+      "type": "Professional membership"
     }
   ],
-  "news": []
+  "news": [
+    {
+      "date": "2026",
+      "category": "Publication",
+      "title": "Metrology challenges and trends for through-glass vias in advanced semiconductor packaging",
+      "description": "New review article in Measurement Science and Technology.",
+      "link": "https://doi.org/10.1088/1361-6501/aebdbb"
+    },
+    {
+      "date": "2026",
+      "category": "Scholarship",
+      "title": "NTU Elite PhD Student Scholarship",
+      "description": "Recognition for academic year 114, semester 1."
+    }
+  ],
+  "teaching": [
+    {
+      "title": "Theory and Applications of Automated Optical Inspection",
+      "role": "Teaching Assistant",
+      "term": "Academic year 114 · Semester 2",
+      "url": "https://course.ntu.edu.tw/en/courses/114-2/16875",
+      "description": "Supporting a course on automated optical inspection principles and industrial imaging applications."
+    },
+    {
+      "title": "Precision Metrology",
+      "role": "Teaching Assistant",
+      "term": "Academic year 115 · Semester 1",
+      "url": "https://course.ntu.edu.tw/en/courses/115-1/30649",
+      "description": "Supporting practical and theoretical learning in dimensional and precision measurement."
+    }
+  ]
 }
