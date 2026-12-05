@@ -62,6 +62,12 @@
                   "name": "scholar",
                   "label": "Google Scholar URL",
                   "widget": "string"
+                },
+                {
+                  "name": "researchgate",
+                  "label": "ResearchGate URL",
+                  "widget": "string",
+                  "required": false
                 }
               ]
             },
@@ -149,6 +155,21 @@
                   "widget": "boolean",
                   "required": false,
                   "default": false
+                },
+                {
+                  "name": "month",
+                  "label": "Publication month (1-12)",
+                  "widget": "number",
+                  "value_type": "int",
+                  "min": 1,
+                  "max": 12,
+                  "required": false
+                },
+                {
+                  "name": "link",
+                  "label": "Publication URL (if no DOI)",
+                  "widget": "string",
+                  "required": false
                 }
               ]
             },
