@@ -1,0 +1,64 @@
+name: Weekly publication discovery
+
+on:
+  schedule:
+    # Every Monday at 01:30 UTC (09:30 Taiwan time)
+    - cron: '30 1 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: publication-discovery
+  cancel-in-progress: false
+
+jobs:
+  scan-publications:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out website
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Find new publications
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          python scripts/check_publications.py --test
+          python scripts/check_publications.py
+
+      - name: Prepare publication review pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data/site.json; then
+            echo "No new publications to review."
+            exit 0
+          fi
+          BRANCH="automation/publication-review"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add data/site.json publication-discovery.md
+          git commit -m "Propose new publications for review"
+          git push --force-with-lease origin "HEAD:refs/heads/$BRANCH"
+          if gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number' | grep -q '[0-9]'; then
+            echo "Updated existing publication review PR."
+          else
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "Review newly indexed research publications" \
+              --body "This weekly check identified possible new papers via OpenAlex and Crossref. Please verify the author attribution, title, date and DOI before merging. Full details are in publication-discovery.md. No public website content changes until you merge."
+          fi
