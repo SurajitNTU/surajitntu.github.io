@@ -6,7 +6,8 @@
   "bio": "I am a doctoral researcher at National Taiwan University working on optical measurement methods for advanced semiconductor packaging. My research addresses the inspection and three-dimensional characterization of glass-based structures, with particular interests in digital holographic microscopy, phase imaging and optical tomography.",
   "links": {
     "linkedin": "https://www.linkedin.com/in/surajitdas111/",
-    "scholar": "https://scholar.google.com/citations?hl=en&user=eIfc0SQAAAAJ"
+    "scholar": "https://scholar.google.com/citations?hl=en&user=eIfc0SQAAAAJ",
+    "researchgate": "https://www.researchgate.net/profile/Surajit-Das-12"
   },
   "research": [
     {
@@ -53,21 +54,84 @@
   "publications": [
     {
       "year": 2026,
+      "month": 6,
+      "title": "Enhanced critical dimension metrology of semiconductor packaging via dual-band scatterometry and sequential optimization",
+      "venue": "Measurement Science and Technology",
+      "authors": [
+        "Fu-Sheng Yang",
+        "Tan-Phuc Le",
+        "Surajit Das",
+        "Min-Ru Wu",
+        "Liang-Chia Chen"
+      ],
+      "link": "https://doi.org/10.1088/1361-6501/ae7745",
+      "abstract": "Dual-band DUV and SWIR scatterometry combined with sensitivity-guided sequential optimization for dimensional reconstruction of submicron packaging features.",
+      "doi": "10.1088/1361-6501/ae7745"
+    },
+    {
+      "year": 2026,
+      "month": 6,
       "title": "Metrology challenges and trends for through-glass vias in advanced semiconductor packaging",
+      "venue": "Measurement Science and Technology",
       "authors": [
         "Surajit Das",
         "Tan-Phuc Le",
         "Sheng-Lih Yeh",
         "Liang-Chia Chen"
       ],
-      "venue": "Measurement Science and Technology",
-      "doi": "10.1088/1361-6501/aebdbb",
+      "link": "https://doi.org/10.1088/1361-6501/aebdbb",
       "abstract": "This review examines optical metrology needs for through-glass vias in advanced packaging, including dimensional characterization, sidewall morphology, defects, measurement uncertainty and inspection throughput.",
-      "highlight": true
+      "doi": "10.1088/1361-6501/aebdbb"
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "title": "Optical critical dimension metrology of HAR micro and sub-micro structures using AI-driven optical scatterometry for advanced semiconductor packaging",
+      "venue": "Proceedings of SPIE",
+      "authors": [
+        "Liang-Chia Chen",
+        "Surajit Das",
+        "Manutious (as listed on ResearchGate)"
+      ],
+      "link": "https://www.researchgate.net/publication/394541775_Optical_critical_dimension_metrology_of_HAR_micro_and_sub-micro_structures_using_AI-driven_optical_scatterometry_for_advanced_semiconductor_packaging",
+      "abstract": "Conference paper on AI-assisted scatterometry and sensitivity analysis for submicron high-aspect-ratio features.",
+      "doi": ""
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "title": "SWIR oblique-scanning scatterometry with global sensitivity analysis and back focal plane imaging for hidden HAR microstructure critical dimension measurement",
+      "venue": "Proceedings of SPIE",
+      "authors": [
+        "Bo-Chen Kuo",
+        "Fu-Sheng Yang",
+        "Surajit Das",
+        "Additional coauthors (see source)"
+      ],
+      "link": "https://www.researchgate.net/publication/394541661_SWIR_oblique-scanning_scatterometry_with_global_sensitivity_analysis_and_back_focal_plane_imaging_for_hidden_HAR_microstructure_critical_dimension_measurement",
+      "abstract": "Study of short-wave infrared scatterometry and back-focal-plane imaging for high-aspect-ratio microstructure measurements.",
+      "doi": ""
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "title": "Angle-resolved chromatic confocal microscopy for accurate free-form surface reconstruction employing back focal plane projection and ANN modeling",
+      "venue": "Proceedings of SPIE",
+      "authors": [
+        "Fu-Sheng Yang",
+        "Yi-Yuan Lu",
+        "Hao-Yu Cheng",
+        "Additional coauthors (see source)"
+      ],
+      "link": "https://www.researchgate.net/publication/394541954_Angle-resolved_chromatic_confocal_microscopy_for_accurate_free-form_surface_reconstruction_employing_back_focal_plane_projection_and_ANN_modeling",
+      "abstract": "Method for reconstructing free-form surfaces using angle-resolved chromatic confocal measurements and neural-network modeling.",
+      "doi": ""
     },
     {
       "year": 2024,
+      "month": 10,
       "title": "A Theoretical Study on the Global Analysis of New Multimodal Optical Metrology for Critical Dimension (CD) Measurement and Stress Analysis in Advanced Semiconductor Packaging",
+      "venue": "IMPACT 2024",
       "authors": [
         "Surajit Das",
         "Wei-Hsin Chein",
@@ -75,22 +139,84 @@
         "Fu-Sheng Yang",
         "Liang-Chia Chen"
       ],
-      "venue": "IMPACT 2024",
-      "doi": "10.1109/IMPACT63555.2024.10818918",
-      "abstract": "A theoretical evaluation of optical critical-dimension metrology and stress analysis for through-silicon vias, using electromagnetic and mechanical simulation with sensitivity analysis."
+      "link": "https://doi.org/10.1109/IMPACT63555.2024.10818918",
+      "abstract": "A theoretical evaluation of optical critical-dimension metrology and stress analysis for through-silicon vias, using electromagnetic and mechanical simulation with sensitivity analysis.",
+      "doi": "10.1109/IMPACT63555.2024.10818918"
     },
     {
       "year": 2024,
+      "month": 6,
       "title": "Advancements in metrology for advanced semiconductor packaging",
+      "venue": "Proceedings of SPIE",
       "authors": [
         "Wei-Hsin Chein",
         "Gaurav Pandey",
         "Surajit Das",
         "Liang-Chia Chen"
       ],
-      "venue": "Proceedings of SPIE",
-      "doi": "10.1117/12.3024745",
-      "abstract": "An overview of measurement approaches used in advanced semiconductor packaging, with emphasis on non-contact inspection and practical limitations for in-line characterization."
+      "link": "https://doi.org/10.1117/12.3024745",
+      "abstract": "An overview of measurement approaches used in advanced semiconductor packaging, with emphasis on non-contact inspection and practical limitations for in-line characterization.",
+      "doi": "10.1117/12.3024745"
+    },
+    {
+      "year": 2023,
+      "month": 12,
+      "title": "Investigation of Ferroelectric Tunnel Junction Characteristics Using Optimized WNx Interfacial Capping Layer Thickness on 5 nm Hf0.25Zr0.75O2 Anti-ferroelectric Film",
+      "venue": "Conference paper",
+      "authors": [
+        "Surajit Das",
+        "Z.-F. Lou",
+        "Asim Senapati",
+        "Additional coauthors (see source)"
+      ],
+      "link": "https://www.researchgate.net/publication/376950166_Investigation_of_Ferroelectric_Tunnel_Junction_Characteristics_Using_Optimized_WNx_Interfacial_Capping_Layer_Thickness_on_5_nm_Hf025Zr075O2_Anti-ferroelectric_Film",
+      "abstract": "",
+      "doi": ""
+    },
+    {
+      "year": 2023,
+      "month": 10,
+      "title": "Low Field Polarization Using a Thin TiNx Interfacial Layer at the Pt/Hf0.33Zr0.66O2 Interface Annealing at Low Temperature of 350°C",
+      "venue": "Conference paper",
+      "authors": [
+        "Surajit Das",
+        "Zhao-Feng Lou",
+        "Asim Senapati",
+        "Additional coauthors (see source)"
+      ],
+      "link": "https://www.researchgate.net/publication/376949581_Low_Field_Polarization_Using_a_Thin_TiNx_Interfacial_Layer_at_the_PtHf033Zr066O2_Interface_Annealing_at_Low_Temperature_of_350C",
+      "abstract": "",
+      "doi": ""
+    },
+    {
+      "year": 2022,
+      "month": 10,
+      "title": "Ferroelectric Memory Characteristics with Long Endurance of Novel La:HfO2 Film at Elevated Annealing Temperature",
+      "venue": "Conference paper",
+      "authors": [
+        "Siddheswar Maikap",
+        "Asim Senapati",
+        "Yi-Lin Shen",
+        "Additional coauthors (see source)"
+      ],
+      "link": "https://www.researchgate.net/publication/365023552_Ferroelectric_Memory_Characteristics_with_Long_Endurance_of_Novel_LaHfO2_Film_at_Elevated_Annealing_Temperature",
+      "abstract": "",
+      "doi": ""
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "title": "An experimental method of bioimpedance measurement and analysis for discriminating tissues of fruit or vegetable",
+      "venue": "AIMS Biophysics",
+      "authors": [
+        "Arijit Roy",
+        "Abhishek Mallick",
+        "Surajit Das",
+        "Abhijit Aich"
+      ],
+      "link": "https://www.researchgate.net/publication/340117603_An_experimental_method_of_bioimpedance_measurement_and_analysis_for_discriminating_tissues_of_fruit_or_vegetable",
+      "abstract": "Bioimpedance measurement method for distinguishing plant tissues through electrical characterization.",
+      "doi": ""
     }
   ],
   "recognition": [
