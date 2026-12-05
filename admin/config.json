@@ -1,0 +1,273 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "SurajitNTU/surajitntu.github.io",
+    "branch": "main"
+  },
+  "media_folder": "assets/uploads",
+  "public_folder": "assets/uploads",
+  "site_url": "https://surajitntu.github.io/",
+  "display_url": "https://surajitntu.github.io/",
+  "collections": [
+    {
+      "name": "academic_profile",
+      "label": "Academic Website Content",
+      "icon": "school",
+      "files": [
+        {
+          "name": "site",
+          "label": "Edit Website Content",
+          "file": "data/site.json",
+          "format": "json",
+          "editor": {
+            "preview": false
+          },
+          "fields": [
+            {
+              "name": "name",
+              "label": "Name",
+              "widget": "string"
+            },
+            {
+              "name": "title",
+              "label": "Academic Title",
+              "widget": "string"
+            },
+            {
+              "name": "affiliation",
+              "label": "Affiliation",
+              "widget": "string"
+            },
+            {
+              "name": "tagline",
+              "label": "Tagline",
+              "widget": "string"
+            },
+            {
+              "name": "bio",
+              "label": "Biography",
+              "widget": "text"
+            },
+            {
+              "name": "links",
+              "label": "Professional Links",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "linkedin",
+                  "label": "LinkedIn URL",
+                  "widget": "string"
+                },
+                {
+                  "name": "scholar",
+                  "label": "Google Scholar URL",
+                  "widget": "string"
+                }
+              ]
+            },
+            {
+              "name": "research",
+              "label": "Research Projects",
+              "widget": "list",
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Project Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "category",
+                  "label": "Research Category",
+                  "widget": "string"
+                },
+                {
+                  "name": "description",
+                  "label": "Summary",
+                  "widget": "text"
+                },
+                {
+                  "name": "keywords",
+                  "label": "Keywords",
+                  "widget": "list",
+                  "field": {
+                    "name": "keyword",
+                    "label": "Keyword",
+                    "widget": "string"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "publications",
+              "label": "Publications",
+              "widget": "list",
+              "summary": "{{fields.year}} — {{fields.title}}",
+              "fields": [
+                {
+                  "name": "year",
+                  "label": "Year",
+                  "widget": "number",
+                  "value_type": "int",
+                  "min": 1900,
+                  "max": 2100
+                },
+                {
+                  "name": "title",
+                  "label": "Article Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "authors",
+                  "label": "Authors (in order)",
+                  "widget": "list",
+                  "field": {
+                    "name": "author",
+                    "label": "Author",
+                    "widget": "string"
+                  }
+                },
+                {
+                  "name": "venue",
+                  "label": "Journal / Conference",
+                  "widget": "string"
+                },
+                {
+                  "name": "doi",
+                  "label": "DOI (without https://doi.org/)",
+                  "widget": "string"
+                },
+                {
+                  "name": "abstract",
+                  "label": "Abstract / Research Summary",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "highlight",
+                  "label": "Feature This Work",
+                  "widget": "boolean",
+                  "required": false,
+                  "default": false
+                }
+              ]
+            },
+            {
+              "name": "news",
+              "label": "Research News and Highlights",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.date}} — {{fields.title}}",
+              "fields": [
+                {
+                  "name": "date",
+                  "label": "Date or Year",
+                  "widget": "string"
+                },
+                {
+                  "name": "category",
+                  "label": "Category",
+                  "widget": "string"
+                },
+                {
+                  "name": "title",
+                  "label": "Headline",
+                  "widget": "string"
+                },
+                {
+                  "name": "description",
+                  "label": "Short Description",
+                  "widget": "text"
+                },
+                {
+                  "name": "link",
+                  "label": "Optional URL",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "teaching",
+              "label": "NTU Teaching Activities",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Course",
+                  "widget": "string"
+                },
+                {
+                  "name": "role",
+                  "label": "Role",
+                  "widget": "string"
+                },
+                {
+                  "name": "term",
+                  "label": "Semester",
+                  "widget": "string"
+                },
+                {
+                  "name": "url",
+                  "label": "Official Course Link",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "recognition",
+              "label": "Scholarships, Awards and Memberships",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Award or Membership",
+                  "widget": "string"
+                },
+                {
+                  "name": "type",
+                  "label": "Type",
+                  "widget": "select",
+                  "options": [
+                    "Scholarship",
+                    "Award",
+                    "Professional membership",
+                    "Recognition"
+                  ],
+                  "required": false
+                },
+                {
+                  "name": "period",
+                  "label": "Year / Validity",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text"
+                },
+                {
+                  "name": "image",
+                  "label": "Certificate Image (only if suitable for public display)",
+                  "widget": "image",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
