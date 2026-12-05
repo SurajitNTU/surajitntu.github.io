@@ -1,0 +1,80 @@
+{
+  "name": "Surajit Das",
+  "title": "PhD Researcher · Optical Metrology",
+  "affiliation": "National Taiwan University",
+  "tagline": "Measuring the invisible. Reconstructing the complex.",
+  "bio": "My research explores optical metrology, digital holographic microscopy, computational imaging and three-dimensional characterization for advanced semiconductor packaging. I work on measurement challenges associated with through-glass vias, phase reconstruction and optical tomography.",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/surajitdas111/",
+    "scholar": "https://scholar.google.com/citations?hl=en&user=eIfc0SQAAAAJ"
+  },
+  "research": [
+    {
+      "title": "Through-Glass Via Metrology",
+      "category": "SEMICONDUCTOR PACKAGING",
+      "description": "Non-destructive optical inspection of via geometry, sidewall morphology and defects in glass substrates.",
+      "keywords": [
+        "TGV",
+        "Glass interposers",
+        "3D metrology"
+      ]
+    },
+    {
+      "title": "Digital Holographic Microscopy",
+      "category": "COMPUTATIONAL IMAGING",
+      "description": "Complex optical-field reconstruction, quantitative phase imaging, numerical refocusing and coherent noise analysis.",
+      "keywords": [
+        "DHM",
+        "Phase imaging",
+        "Interferometry"
+      ]
+    },
+    {
+      "title": "Optical Tomography",
+      "category": "VOLUMETRIC IMAGING",
+      "description": "Multi-angle optical imaging and refractive-index reconstruction of transparent microstructures.",
+      "keywords": [
+        "Tomography",
+        "Refractive index",
+        "3D reconstruction"
+      ]
+    },
+    {
+      "title": "Optical Metrology for Photonics",
+      "category": "EMERGING APPLICATIONS",
+      "description": "Optical measurement methods relevant to glass waveguides and advanced photonic packaging.",
+      "keywords": [
+        "Waveguides",
+        "CPO",
+        "Inspection"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "year": 2026,
+      "title": "Metrology challenges and trends for through-glass vias in advanced semiconductor packaging",
+      "venue": "Measurement Science and Technology",
+      "doi": "10.1088/1361-6501/aebdbb"
+    },
+    {
+      "year": 2024,
+      "title": "A Theoretical Study on the Global Analysis of New Multimodal Optical Metrology for Critical Dimension (CD) Measurement and Stress Analysis in Advanced Semiconductor Packaging",
+      "venue": "IMPACT 2024",
+      "doi": "10.1109/IMPACT63555.2024.10818918"
+    },
+    {
+      "year": 2024,
+      "title": "Advancements in metrology for advanced semiconductor packaging",
+      "venue": "Proceedings of SPIE",
+      "doi": "10.1117/12.3024745"
+    }
+  ],
+  "recognition": [
+    {
+      "title": "IEEE Graduate Student Member",
+      "description": "Membership certificate valid through December 2027"
+    }
+  ],
+  "news": []
+}
