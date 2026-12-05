@@ -1,7 +1,7 @@
 const $=id=>document.getElementById(id),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=p=>p.doi?'https://doi.org/'+encodeURIComponent(p.doi):(p.link||'#');
-const publication=p=>'<article class="pub"><div class="pub-year">'+esc(p.year)+'</div><div><h3>'+esc(p.title)+'</h3><div class="authors">'+esc((p.authors||[]).join(', '))+'</div><div class="venue">'+esc(p.venue)+'</div>'+(p.abstract?'<details><summary>Overview</summary><p>'+esc(p.abstract)+'</p></details>':'')+'</div><a class="link" target="_blank" rel="noopener" href="'+esc(link(p))+'">Publication ↗</a></article>';
-const byDate=(a,b)=>(b.year-a.year)||((b.month||0)-(a.month||0));
+const publication=p=>'<article class="pub"><div class="pub-year">'+esc(p.month>=1&&p.month<=12?new Date(Date.UTC(p.year,p.month-1,1)).toLocaleString("en-US",{month:"short",year:"numeric",timeZone:"UTC"}):p.year)+'</div><div><h3>'+esc(p.title)+'</h3><div class="authors">'+esc((p.authors||[]).join(', '))+'</div><div class="venue">'+esc(p.venue)+'</div>'+(p.abstract?'<details><summary>Overview</summary><p>'+esc(p.abstract)+'</p></details>':'')+'</div><a class="link" target="_blank" rel="noopener" href="'+esc(link(p))+'">Publication ↗</a></article>';
+const byDate=(a,b)=>(Number(b.year)-Number(a.year))||((Number(b.month)||0)-(Number(a.month)||0))||((Number(b.day)||0)-(Number(a.day)||0));
 async function load(){let d;try{const r=await fetch('./data/site.json',{cache:'no-store'});if(!r.ok)throw Error('Unable to read content');d=await r.json()}catch(e){console.error(e);if($('content-error'))$('content-error').textContent='Content is temporarily unavailable.';return}
 const page=document.body.dataset.page;
 if(page==='home'){const p=[...(d.publications||[])].sort(byDate);if(p.length){$('latest-list').innerHTML=p.slice(0,3).map(publication).join('')}if($('home-bio'))$('home-bio').textContent=d.bio||''}
