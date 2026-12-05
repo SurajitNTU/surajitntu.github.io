@@ -87,3 +87,22 @@ Shared styling is in `assets/site.css`, and the client-side content renderer is 
 Publication details are maintained in `data/site.json`, including an optional `month`, DOI and source `link`. This site currently lists the ten records visible on the owner's ResearchGate page during the December 2026 review and the separate 2026 through-glass-via review already held in the website collection. The newest three entries are shown first, sorted by year and month; the remainder appears under a collapsible archive. The author lists on some ResearchGate entries were truncated, so incomplete lists are explicitly marked as such and link to the source.
 
 Publication statistics were removed at the owner's request. The older disclaimer paragraph beneath publications was also removed. The CMS at `/admin/` still edits the underlying data file, and changes appear across the corresponding pages after GitHub Pages deployment.
+
+## Weekly publication monitoring (OpenAlex + Crossref)
+
+GitHub Actions workflow: `.github/workflows/publication-sync.yml`. It runs every **Monday at 01:30 UTC (09:30 Asia/Taipei)** and can also be started through **Actions → Weekly publication discovery → Run workflow**.
+
+1. The Python script `scripts/check_publications.py` reads `data/site.json` and uses existing verified DOI author lists as identity anchors. It looks up matching OpenAlex author IDs and queries Crossref for DOI records that contain an exact Surajit Das byline **plus at least two coauthors** already present in those reference records.
+2. The script compares DOI and normalized titles against existing entries, keeping only new, confidently matched records.
+3. If candidates are found, the workflow updates **automation/publication-review** and opens a pull request. The new papers are **not published until you review and merge that PR**. If there are no matches, it makes no changes.
+4. Merging a PR causes the existing website's latest-three view and earlier-publications dropdown to update automatically, with publication dates sorted newest-first.
+
+### One-time GitHub permission setting
+
+**Important:** On some repositories GitHub disables pull-request creation by workflows by default. Go to **Settings → Actions → General → Workflow permissions** and enable **Allow GitHub Actions to create and approve pull requests** (only PR creation is used; this workflow never approves or merges PRs). The workflow declares the narrow permissions `contents: write` and `pull-requests: write`. No personal access token or third-party GitHub App is required for the PR operation after the repo setting is enabled.
+
+OpenAlex's free API works for these limited queries without a key. If OpenAlex starts throttling unauthenticated calls, you can optionally set a repository Actions secret named `OPENALEX_API_KEY`; **never put API keys in website source or in chat**. Crossref is queried without a key. The discovery script only reads metadata; it never scrapes Google Scholar or ResearchGate.
+
+**Limitations:** A publisher/indexing delay can make new papers appear after publication. A paper with new collaborators and no resolvable OpenAlex author ID may be missed rather than falsely attributed. If either metadata API is unavailable, a run can fail without changing your site. Confirm new paper records before merging. The workflow was added in code, but its first live scheduled execution and GitHub PR permission setting still require verification.
+
+To run just the offline matching tests locally: `python scripts/check_publications.py --test`.
