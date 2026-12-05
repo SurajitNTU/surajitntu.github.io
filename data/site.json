@@ -70,7 +70,7 @@
     },
     {
       "year": 2026,
-      "month": 6,
+      "month": 11,
       "title": "Metrology challenges and trends for through-glass vias in advanced semiconductor packaging",
       "venue": "Measurement Science and Technology",
       "authors": [
@@ -81,7 +81,8 @@
       ],
       "link": "https://doi.org/10.1088/1361-6501/aebdbb",
       "abstract": "This review examines optical metrology needs for through-glass vias in advanced packaging, including dimensional characterization, sidewall morphology, defects, measurement uncertainty and inspection throughput.",
-      "doi": "10.1088/1361-6501/aebdbb"
+      "doi": "10.1088/1361-6501/aebdbb",
+      "day": 19
     },
     {
       "year": 2025,
