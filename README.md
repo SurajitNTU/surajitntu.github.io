@@ -69,3 +69,21 @@ The website computes the number of works listed on the site, journal articles, c
 The CMS now has optional `scholarMetrics` fields: `citations`, `hIndex`, `i10Index`, and `asOf`. Enter these only after reading the numbers from the owner's Google Scholar profile, including the date of verification. The site shows *Not verified* until these are populated. Google Scholar totals are not reliably accessible in the current automated environment and are not synchronized automatically. A public Scholar link is always provided.
 
 When editing publications, keep author names and DOI metadata consistent with publishers/NTU records. The one-paragraph text is explicitly a **research summary**, not a verbatim official abstract. To change the theme or model engine, edit `index.html` and validate before deployment.
+
+## Multi-page academic website
+
+The website now uses dedicated pages:
+- `index.html` — Home and latest-three publications
+- `about.html` — About
+- `research.html` — Research
+- `publications.html` — Latest three plus expandable earlier-publications archive
+- `simulations.html` — Interactive Simulation World
+- `teaching.html` — Teaching
+- `recognition.html` — Scholarships and memberships
+- `contact.html` — Contact
+
+Shared styling is in `assets/site.css`, and the client-side content renderer is `assets/site.js`.
+
+Publication details are maintained in `data/site.json`, including an optional `month`, DOI and source `link`. This site currently lists the ten records visible on the owner's ResearchGate page during the December 2026 review and the separate 2026 through-glass-via review already held in the website collection. The newest three entries are shown first, sorted by year and month; the remainder appears under a collapsible archive. The author lists on some ResearchGate entries were truncated, so incomplete lists are explicitly marked as such and link to the source.
+
+Publication statistics were removed at the owner's request. The older disclaimer paragraph beneath publications was also removed. The CMS at `/admin/` still edits the underlying data file, and changes appear across the corresponding pages after GitHub Pages deployment.
