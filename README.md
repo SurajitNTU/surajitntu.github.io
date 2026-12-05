@@ -44,3 +44,16 @@ The `recognition` collection contains NTU Elite PhD Student Scholarships for aca
 Teaching assistant courses are stored in `teaching`, with links to the official NTU course pages. New courses can be added using the same JSON pattern.
 
 **Important:** The website does not automatically sync with Google Scholar or Google Drive; content is manually updated in `data/site.json`. A CMS and automated import workflow could be added later.
+
+## Visual Content Manager (Sveltia CMS)
+
+After this branch is merged into `main` and Pages deploys it, open **https://surajitntu.github.io/admin/**.
+
+1. Click **Sign In with Token**. Generate a fine-grained personal access token for the repository `SurajitNTU/surajitntu.github.io`. Grant only **Contents: Read and write** as needed by the CMS.
+2. Paste your token into the CMS sign-in page only. **Never share a token with ChatGPT, put it in a chat, or commit it to GitHub.** You can revoke it in your GitHub account settings. Use GitHub 2FA.
+3. Select **Academic Website Content → Edit Website Content**, change fields, and save/publish. Updates are written to `data/site.json` on `main`.
+4. After GitHub Pages redeploys, reload the public website to see the changes.
+
+The CMS edits one structured JSON file with separate expandable sections for biography, links, projects, publications, news, teaching, and recognition. It is not yet a full simulation-code editor. Creating a new MATLAB/Python engine or changing website layouts still requires code changes.
+
+**Current limits:** The CMS is a public webpage, but GitHub repository write access is required for saving content. The interface uses Sveltia's official CDN script and no password is embedded in the repository. The login flow has not yet been tested end-to-end with the owner's GitHub token; verify it once deployed.
