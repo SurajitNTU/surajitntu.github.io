@@ -36,3 +36,41 @@ canvas{max-width:100%;height:auto}
  .pub{grid-template-columns:60px minmax(0,1fr) 90px}
  .grid{gap:14px}
 }
+
+/* Homepage-only optical wavefront: decorative canvas stays behind real content. */
+body[data-page="home"] .hero{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+}
+body[data-page="home"] #hero-wavefront{
+  position:absolute;
+  z-index:0;
+  inset:0;
+  width:100%;
+  height:100%;
+  display:block;
+  pointer-events:none;
+}
+body[data-page="home"] .hero > :not(#hero-wavefront){
+  position:relative;
+  z-index:1;
+  min-width:0;
+}
+body[data-page="home"] .hero > div:first-of-type{
+  background:linear-gradient(90deg,rgba(250,249,246,.96),rgba(250,249,246,.87) 68%,rgba(250,249,246,.60));
+  border-radius:4px;
+}
+body[data-page="home"] .hero .aside{
+  background:rgba(238,242,241,.95);
+  backdrop-filter:blur(4px);
+}
+@media(max-width:650px){
+  body[data-page="home"] .hero > div:first-of-type{
+    background:rgba(250,249,246,.88);
+  }
+  body[data-page="home"] .hero .aside{backdrop-filter:none}
+}
+@media(prefers-reduced-motion:reduce){
+  body[data-page="home"] #hero-wavefront{opacity:.70}
+}
