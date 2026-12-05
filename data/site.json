@@ -1,9 +1,9 @@
 {
   "name": "Surajit Das",
-  "title": "PhD Researcher · Optical Metrology",
+  "title": "Doctoral Researcher | Optical Metrology",
   "affiliation": "National Taiwan University",
-  "tagline": "Measuring the invisible. Reconstructing the complex.",
-  "bio": "My research explores optical metrology, digital holographic microscopy, computational imaging and three-dimensional characterization for advanced semiconductor packaging. I work on measurement challenges associated with through-glass vias, phase reconstruction and optical tomography.",
+  "tagline": "Optical metrology for complex microstructures",
+  "bio": "I am a doctoral researcher at National Taiwan University working on optical measurement methods for advanced semiconductor packaging. My research addresses the inspection and three-dimensional characterization of glass-based structures, with particular interests in digital holographic microscopy, phase imaging and optical tomography.",
   "links": {
     "linkedin": "https://www.linkedin.com/in/surajitdas111/",
     "scholar": "https://scholar.google.com/citations?hl=en&user=eIfc0SQAAAAJ"
@@ -12,7 +12,7 @@
     {
       "title": "Through-Glass Via Metrology",
       "category": "SEMICONDUCTOR PACKAGING",
-      "description": "Non-destructive optical inspection of via geometry, sidewall morphology and defects in glass substrates.",
+      "description": "Optical inspection of through-glass vias, including geometry, sidewall characteristics and internal defects.",
       "keywords": [
         "TGV",
         "Glass interposers",
@@ -22,7 +22,7 @@
     {
       "title": "Digital Holographic Microscopy",
       "category": "COMPUTATIONAL IMAGING",
-      "description": "Complex optical-field reconstruction, quantitative phase imaging, numerical refocusing and coherent noise analysis.",
+      "description": "Quantitative phase imaging, numerical propagation and reconstruction of optical fields from holographic measurements.",
       "keywords": [
         "DHM",
         "Phase imaging",
@@ -32,7 +32,7 @@
     {
       "title": "Optical Tomography",
       "category": "VOLUMETRIC IMAGING",
-      "description": "Multi-angle optical imaging and refractive-index reconstruction of transparent microstructures.",
+      "description": "Multi-angle optical measurements and reconstruction of refractive-index distributions in transparent structures.",
       "keywords": [
         "Tomography",
         "Refractive index",
@@ -42,7 +42,7 @@
     {
       "title": "Optical Metrology for Photonics",
       "category": "EMERGING APPLICATIONS",
-      "description": "Optical measurement methods relevant to glass waveguides and advanced photonic packaging.",
+      "description": "Metrology questions associated with glass waveguides, interposers and photonic packaging.",
       "keywords": [
         "Waveguides",
         "CPO",
@@ -62,7 +62,7 @@
       ],
       "venue": "Measurement Science and Technology",
       "doi": "10.1088/1361-6501/aebdbb",
-      "abstract": "A review of the role of through-glass vias in heterogeneous packaging and the metrology challenges created by their high-aspect-ratio geometry. It examines manufacturing-relevant attributes such as via dimensions, sidewall quality and hidden defects, and surveys approaches toward reliable non-destructive characterization.",
+      "abstract": "This review examines optical metrology needs for through-glass vias in advanced packaging, including dimensional characterization, sidewall morphology, defects, measurement uncertainty and inspection throughput.",
       "highlight": true
     },
     {
@@ -77,7 +77,7 @@
       ],
       "venue": "IMPACT 2024",
       "doi": "10.1109/IMPACT63555.2024.10818918",
-      "abstract": "The work theoretically evaluates multimodal optical metrology for critical-dimension measurement and thermomechanical stress assessment of high-aspect-ratio through-silicon vias. Finite-difference time-domain and finite-element simulations provide a framework for studying complementary measurement signals."
+      "abstract": "A theoretical evaluation of optical critical-dimension metrology and stress analysis for through-silicon vias, using electromagnetic and mechanical simulation with sensitivity analysis."
     },
     {
       "year": 2024,
@@ -90,7 +90,7 @@
       ],
       "venue": "Proceedings of SPIE",
       "doi": "10.1117/12.3024745",
-      "abstract": "An overview of non-contact and high-precision measurement techniques relevant to advanced semiconductor packaging. It compares microscopy, electron and scanning-probe approaches, scatterometry, reflectometry and interferometric methods while discussing constraints on high-throughput inline inspection."
+      "abstract": "An overview of measurement approaches used in advanced semiconductor packaging, with emphasis on non-contact inspection and practical limitations for in-line characterization."
     }
   ],
   "recognition": [
@@ -118,16 +118,17 @@
     {
       "title": "IEEE Graduate Student Membership",
       "period": "Valid through December 2027",
-      "description": "Graduate Student Member in good standing. Certificate on file; full certificate is not displayed publicly.",
-      "type": "Professional membership"
+      "description": "IEEE Graduate Student Member; certificate valid through December 2027.",
+      "type": "Professional membership",
+      "image": "assets/ieee-membership.png"
     }
   ],
   "news": [
     {
       "date": "2026",
       "category": "Publication",
-      "title": "Metrology challenges and trends for through-glass vias in advanced semiconductor packaging",
-      "description": "New review article in Measurement Science and Technology.",
+      "title": "Review published: through-glass via metrology",
+      "description": "Our review in Measurement Science and Technology surveys measurement challenges in glass-based advanced packaging.",
       "link": "https://doi.org/10.1088/1361-6501/aebdbb"
     },
     {
@@ -143,14 +144,21 @@
       "role": "Teaching Assistant",
       "term": "Academic year 114 · Semester 2",
       "url": "https://course.ntu.edu.tw/en/courses/114-2/16875",
-      "description": "Supporting a course on automated optical inspection principles and industrial imaging applications."
+      "description": "Teaching assistant, Theory and Applications of Automated Optical Inspection, National Taiwan University."
     },
     {
       "title": "Precision Metrology",
       "role": "Teaching Assistant",
       "term": "Academic year 115 · Semester 1",
       "url": "https://course.ntu.edu.tw/en/courses/115-1/30649",
-      "description": "Supporting practical and theoretical learning in dimensional and precision measurement."
+      "description": "Teaching assistant, Precision Metrology, National Taiwan University."
     }
-  ]
+  ],
+  "scholarMetrics": {
+    "citations": null,
+    "hIndex": null,
+    "i10Index": null,
+    "asOf": "",
+    "source": "https://scholar.google.com/citations?hl=en&user=eIfc0SQAAAAJ"
+  }
 }
